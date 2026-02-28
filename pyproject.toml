@@ -1,0 +1,8 @@
+[project]
+name = "number-battle-tree"
+version = "0.1.0"
+description = "Dynamic tree simulation for a number game"
+authors = [ { name = "Your Name" } ]
+
+[tool.poetry.dev-dependencies]
+pytest = "^7.0"
